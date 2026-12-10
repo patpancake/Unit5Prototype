@@ -37,6 +37,3 @@
     </div>
 
     </div>
-    
-</body>
-</html>
