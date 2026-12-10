@@ -7,5 +7,5 @@ Every screenshot must show the date (clock or file name) and have a caption that
 
 | # | Date | Screen | Data used | Data state | Caption: this proves... | Screenshot file | Commit |
 |---|------|--------|-----------|------------|-------------------------|-----------------|--------|
-| 1 |      |        |           |            |                         |                 |        |
-| 2 |      |        |           |            |                         |                 |        |
+| 1 |2026-10-12|        |           |            |Shows three cards on wide screen|2026-10-12_menu_wide.png|        |
+| 2 |2026-10-12|        |           |            |Shows three cards on mobile width screen|2026-10-12_menu_narrow.png|        |
